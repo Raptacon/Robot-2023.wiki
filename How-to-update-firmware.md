@@ -1,12 +1,14 @@
 To update PIP:
        Find the path to python.exe:
-              Go to the windows search bar and search “python”
-              The folder where python is downloaded
+                Go to the windows search bar and search “python”
+                The folder where python is downloaded
       (the path to python.exe)/python.exe -m pip install -- upgrade pip
+
 To update WPILib on the laptop:
       [Instructions we used](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) 
       Go to https://github.com/wpilibsuite/allwpilib/releases/tag/v2023.1.1
       Download the asset that corresponds to your OS
+
      If you have windows 10:
               Close the github download page
               Right click and click mount
