@@ -10,7 +10,7 @@
 * Design documents with hypothetical arm manipulation
 * Design autonomous
 * Reverse joystick
-* Teach newbies molemade?
+* Teach newbies mermaid
 * Swerve Drive
 * Inverse kinematics
 * PID
