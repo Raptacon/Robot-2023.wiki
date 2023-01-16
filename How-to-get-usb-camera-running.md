@@ -1,0 +1,3 @@
+-Have robotpy-cscore installed on robot
+-during robot initialization call cameraserver.launch()
+-to put camera on dashboard, go to cameraserver tab 
