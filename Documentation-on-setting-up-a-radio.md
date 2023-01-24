@@ -1,4 +1,4 @@
-* Grab ethernet cable + power cord
+* Grab ethernet cable + power cord - these should be labeled in the programming cabenet in the robot room.
 * Open frc radio configuration
 * Select Ethernet on startup
     * Don’t plugin the radio via ethernet cable
