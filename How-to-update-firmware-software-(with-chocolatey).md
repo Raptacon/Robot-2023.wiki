@@ -18,7 +18,7 @@ To update WPILib on the laptop (Software)
      * Everything: installs the full development environment (VS code, extensions, all dependencies), WPILib tools, and JDK
      * finish the installer
 If commands2 isn't installed
-* Run "python -m pip install -u robotpy[commands2]"
+* Run "python -m pip install -U robotpy[commands2]"
 
 
 Update requirements to current year (Software)
