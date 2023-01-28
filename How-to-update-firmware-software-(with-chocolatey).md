@@ -68,6 +68,7 @@ After reimaging you need to redownload python onto the robot (Firmware)
 * Connect to the robot
 * install python through “python -m robotpy_installer install-python”
 * Run “Python -m robotpy_installer install -r .\deploy_utils\Installer-script-win\pip_requirements.txt”
+* Run “python -m robotpy_installer install robotpy[commands2]“
 * Make sure the motor controllers are updated, which is different for each robot
 Test if all of the firmware is updated
 * Go to vs code and deploy main code to the robot
