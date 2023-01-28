@@ -1,9 +1,9 @@
-To update PIP
+To update PIP (Software)
 * Find the path to python.exe
      * Go to the windows search bar and search “python”
      * The folder where python is downloaded
 * Put ‘(the path to python.exe)/python.exe -m pip install -- upgrade pip’ in vs code
-To update WPILib on the laptop
+To update WPILib on the laptop (Software)
 * [Instructions we used](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) 
 * Go to https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html
 * Scroll down to “downloading”
@@ -19,12 +19,12 @@ To update WPILib on the laptop
      * finish the installer
 
 
-Update requirements to current year
+Update requirements to current year (Software)
 * To update requirements.txt to new year 
      * Change the year in the txt file and then “pip install -r requirements.txt”
 
 
-To update the robot's firmware and images to a different year
+To update the robot's firmware and images to a different year (Firmware)
 * Download gametools (if not already installed)
 * Go to [this link](https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html#473762) and download 
 * Go to the file and 
@@ -35,13 +35,13 @@ To update the robot's firmware and images to a different year
           * This takes awhile
      * After it downloads it will restart the computer
 
-To reimage the robot
+To reimage the robot (Firmware)
 * Open the FRC roboRIO imaging tool
 * Connect to the robot either wirelessly or wired(2023 us think wired is easier)
 * If the “update firmware” option is grayed out, it’s up to date
 * Click format target
 
-If it’s a new RoboRio 2: install stuff onto the micro SD card
+If it’s a new RoboRio 2: install stuff onto the micro SD card (Firmware)
 * The link we used: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/roborio2-imaging.html
 * Get the micro SD card
 * Get a way to connect the SD card to the computer
@@ -54,7 +54,7 @@ If it’s a new RoboRio 2: install stuff onto the micro SD card
      * Select the destination microSD device
      * Press flash
 
-After reimaging you need to redownload python onto the robot
+After reimaging you need to redownload python onto the robot (Firmware)
 * You need new virtual environment
      * Look below for steps
 * You need to be connected to internet
@@ -75,12 +75,12 @@ Test if all of the firmware is updated
      * Got to vscode terminal and type in (py robot.py deploy) then press enter
 * Open up drive station and if deployed successfully it should work 
 
-How to download new virtual environment
+How to download new virtual environment (Firmware)
 * Go to VS code
 * Input “python -m venv ” + whatever you want to call it
 * Create new terminal
 
-How to upgrade motor firmware
+How to upgrade motor firmware (Firmware)
 * Open or download the current version of phoenix tuner(2023: phoenix tuner X)
      * Go to the three lines in the top right corner
      * Go to settings
