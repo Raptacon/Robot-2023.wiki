@@ -17,6 +17,8 @@ To update WPILib on the laptop (Software)
      * Tools only: installs just the WPILip tools (Pathweaver, Shuffleboard, robotBuilder, SysID, Glass, and OutlineViewer) and JDK
      * Everything: installs the full development environment (VS code, extensions, all dependencies), WPILib tools, and JDK
      * finish the installer
+If commands2 isn't installed
+* Run "python -m pip install -u robotpy[commands2]"
 
 
 Update requirements to current year (Software)
