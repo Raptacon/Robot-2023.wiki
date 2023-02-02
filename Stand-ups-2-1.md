@@ -7,4 +7,4 @@ Today:
 * Anisa and Conner: Input System
 * Logan: Test autonomous and update goToDist and turnToAngle to work with PID
 * Lincoln: Figure out shuffleboard
-* Alex: 
+* Alex: Figure out encoders
