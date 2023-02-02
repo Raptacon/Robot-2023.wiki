@@ -5,6 +5,8 @@ Last time:
 
 Today:
 * Anisa and Conner: Input System
-* Logan: Test autonomous and update goToDist and turnToAngle to work with PID
+* Logan and Eric: work on config system
 * Lincoln: Figure out shuffleboard
 * Alex: Figure out encoders
+* Leif: Merge requests and checking in on the Kanban board.
+
